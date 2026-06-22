@@ -1,0 +1,21 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,0fr);
+    gap: 10px;
+    text-align: center;
+}
+.container input{
+    background-color: crimson;
+    color: white;
+    font-size: large;
+    border:none;
+    height: 50px;
+    width: 50px;
+    text-align: center;
+}
+h1{
+    background-color: crimson;
+    width: 300px;
+    text-align: center;
+    color: white;
+}
