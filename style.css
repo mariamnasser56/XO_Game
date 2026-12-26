@@ -12,7 +12,7 @@ body {
     justify-content: center;
     align-items: center;
     gap: 30px;
-    background: #171923;
+    background: #ffffff;
     font-family: Arial, sans-serif;
 }
 
@@ -42,7 +42,7 @@ h1 {
 .container input {
     width: 90px;
     height: 90px;
-    background: #343c50;
+    background: #3d2b3d;
     color: #ffffff;
     font-size: 42px;
     font-weight: bold;
